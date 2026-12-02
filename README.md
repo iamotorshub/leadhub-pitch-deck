@@ -1,9 +1,5 @@
-# LeadHub · Investor Pitch Deck (v5 Lumen EN)
+# LeadHub — landing and decks
 
-Online presentation for investors and venture capital partners.
-
-- 🌐 **Live Web Presentation:** [https://iamotorshub.github.io/leadhub-pitch-deck/](https://iamotorshub.github.io/leadhub-pitch-deck/)
-- 📄 **Download PDF:** [leadhub-deck.pdf](https://iamotorshub.github.io/leadhub-pitch-deck/leadhub-deck.pdf)
-
----
-*Confidential · IA MotorsHub © 2026*
+- `index.html`: public landing (built by closers, for closers).
+- `deck/LeadHub-V7-Lumen.pdf`: V7 Lumen deck, the everyday deck for any audience.
+- `deck/LeadHub-V6-Investor-Deck.pdf`: V6 investor deck with financials, for second meetings only (not linked from the landing).
